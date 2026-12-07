@@ -1,8 +1,8 @@
-FROM headscale/headscale:v0.29.7
+FROM headscale/headscale:v0.29.8
 
 # Bumping this value forces CapRover to rebuild the image layer above, which
 # re-pulls the pinned base image and re-copies the config files.
-ARG CACHEBUST=3
+ARG CACHEBUST=4
 
 # Copy valid configuration files
 COPY config.yaml /etc/headscale/config.yaml
